@@ -1,1 +1,16 @@
-Welcome to the cms wiki!
+# Inhaltstypen & Indexierung
+
+* [Installieren](https://github.com/RevisionTen/cms/wiki/Installation)
+* [Seiten Templates](https://github.com/RevisionTen/cms/wiki/Creating-page-templates)
+* [Eigene Entitäten](https://github.com/RevisionTen/cms/wiki/Adding-custom-entities)
+* [Berechtigungen](https://github.com/RevisionTen/cms/wiki/Permissions)
+* [Solr](https://github.com/RevisionTen/cms/wiki/Solr)
+* [Form Types](https://github.com/RevisionTen/cms/wiki/Form-types)
+
+Editor
+
+* [Frontend-Editor Events](https://github.com/RevisionTen/cms/wiki/Frontend-editor)
+
+Weiteres
+
+* [https://github.com/RevisionTen/cms/wiki/PWA-und-manifest.json-in-Symfony](PWA und manifest.json in Symfony)
