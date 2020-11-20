@@ -103,7 +103,7 @@ class PlanetItem extends Item
      *
      * {@inheritdoc}
      */
-    public static function getVariables(array $item): array
+    public static function getVariables(array $itemOptions): array
     {
         return [
             $item['name'].'.label',
