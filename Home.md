@@ -6,6 +6,7 @@
 * [Berechtigungen](https://github.com/RevisionTen/cms/wiki/Permissions)
 * [Solr](https://github.com/RevisionTen/cms/wiki/Solr)
 * [Form Types](https://github.com/RevisionTen/cms/wiki/Form-types)
+* [Formularbuilder erweitern](https://github.com/RevisionTen/cms/wiki/Formularbuilder-erweitern)
 
 ### Editor
 
