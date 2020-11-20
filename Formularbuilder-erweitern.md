@@ -99,6 +99,8 @@ class PlanetItem extends Item
     }
 
     /**
+     * Diese Methode beschreibt welche Twig-Variablen im Email-Template verfügbar sind.
+     *
      * {@inheritdoc}
      */
     public static function getVariables(array $item): array
