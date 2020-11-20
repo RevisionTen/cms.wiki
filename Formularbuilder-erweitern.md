@@ -1,4 +1,7 @@
-Hier am Bespiel einer Planeten-Auswahl beschrieben wie man den Formularbuilder um neue Feldtypen (*"Items"*) erweitert
+Hier am Bespiel einer Planeten-Auswahl beschrieben wie man den Formularbuilder um neue Feldtypen (*"Items"*) erweitert.
+
+Feldtypen dürfen genau wie normale Symfony FormTypes auch Services sein und implementieren auch das normale FormTypeInterface. 
+
 
 ```YAML
 forms:
