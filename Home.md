@@ -1,4 +1,4 @@
-# Inhaltstypen & Indexierung
+### Inhaltstypen & Indexierung
 
 * [Installieren](https://github.com/RevisionTen/cms/wiki/Installation)
 * [Seiten Templates](https://github.com/RevisionTen/cms/wiki/Creating-page-templates)
@@ -7,10 +7,10 @@
 * [Solr](https://github.com/RevisionTen/cms/wiki/Solr)
 * [Form Types](https://github.com/RevisionTen/cms/wiki/Form-types)
 
-Editor
+### Editor
 
 * [Frontend-Editor Events](https://github.com/RevisionTen/cms/wiki/Frontend-editor)
 
-Weiteres
+### Weiteres
 
 * [PWA und manifest.json in Symfony](https://github.com/RevisionTen/cms/wiki/PWA-und-manifest.json-in-Symfony)
