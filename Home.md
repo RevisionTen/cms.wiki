@@ -13,4 +13,4 @@ Editor
 
 Weiteres
 
-* [https://github.com/RevisionTen/cms/wiki/PWA-und-manifest.json-in-Symfony](PWA und manifest.json in Symfony)
+* [PWA und manifest.json in Symfony]https://github.com/RevisionTen/cms/wiki/PWA-und-manifest.json-in-Symfony
