@@ -1,7 +1,7 @@
 
 #### Preparation
 
-- Create your Symfony application:
+Create your Symfony application:
 ```
 symfony new --full my_project
 ```
