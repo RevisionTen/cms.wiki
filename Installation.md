@@ -1,16 +1,12 @@
-> :warning: Unfortunately at the moment Symfony 4.4.* includes `twig/twig v3.0.1`  in its lockfile which conflicts with this bundle because `gregwar/image-bundle` is not yet compatible with `twig/twig v3.0.1`.
-> To get around this issue **delete your `composer.lock` file and vendor folder after creating your fresh symfony installation**.
->
-> You also need to add `"doctrine/orm": "2.7.5",` to your composer.json
 
 #### Preparation
 
-- Install Symfony:
+- Create your Symfony application:
 ```
-symfony new --full my_project --version=lts
+symfony new --full my_project
 ```
 
-### Step 1. Install the bundle via composer
+### Step 1. Install the CMS bundle via composer
 
 ```bash
 composer req revision-ten/cms
@@ -18,11 +14,12 @@ composer req revision-ten/cms
 
 #### Step 2: Add the new bundles to the kernel
 
-Add the following bundles to your config/bundles.php:
+Add the following bundles to your config/bundles.php **in this order**:
 ```PHP
 RevisionTen\CQRS\CQRSBundle::class => ['all' => true],
 RevisionTen\CMS\CMSBundle::class => ['all' => true],
 RevisionTen\Forms\FormsBundle::class => ['all' => true],
+Cocur\Slugify\Bridge\Symfony\CocurSlugifyBundle::class => ['all' => true],
 ```
 
 ### Step 3: Add routes
