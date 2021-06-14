@@ -1,5 +1,5 @@
 
-#### Preparation
+### Preparation
 
 Create your Symfony application:
 ```
@@ -12,7 +12,7 @@ symfony new --full my_project
 composer req revision-ten/cms
 ```
 
-#### Step 2: Add the new bundles to the kernel
+### Step 2: Add the new bundles to the kernel
 
 Add the following bundles to your config/bundles.php **in this order**:
 ```PHP
@@ -47,7 +47,7 @@ Run `bin/console doctrine:schema:update --force` to update your database schema.
 
 Run `bin/console assets:install --symlink` to install the bundle assets.
 
-## Setup
+### Setup
 
 Make sure your website is able to send emails first. [Use gmail If you can't send emails locally][use-gmail].
 
@@ -61,11 +61,11 @@ If you lost your QR-code you can use this command to generate a new one: `bin/co
 
 Start your web-server and login at `/login`.
 
-## Configuration
+### Configuration
 
 You can find the full configuration in [`/vendor/revision-ten/cms/Resources/config/cms.yaml`][config].
 
-## Extend your Bootstrap spacing classes
+### Extend your Bootstrap spacing classes
 
 Add a 6er-spacing Bootstrap utility class to your css.
 
@@ -87,7 +87,7 @@ $spacers: map-merge(
 );
 ```
 
-## Caching
+### Caching
 
 The cms uses a shared memory segment to keep the cache consistent across multiple apcu processes.
 
