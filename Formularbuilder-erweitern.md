@@ -5,7 +5,6 @@ Feldtypen dürfen genau wie normale Symfony FormTypes auch Services sein und imp
 
 ```YAML
 forms:
-    load_easyadmin_config: false
     item_types:
         
         [...]
