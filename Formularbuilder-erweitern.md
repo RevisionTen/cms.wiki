@@ -53,7 +53,11 @@ declare(strict_types=1);
 
 namespace App\Form\Items;
 
+use App\Form\Planet;
 use RevisionTen\Forms\Form\Items\Item;
+use Symfony\Component\Form\Extension\Core\Type\CheckboxType;
+use Symfony\Component\Form\Extension\Core\Type\ChoiceType;
+use Symfony\Component\Form\FormBuilderInterface;
 
 class PlanetItem extends Item
 {
@@ -80,8 +84,8 @@ class PlanetItem extends Item
     public function buildItem(FormBuilderInterface $builder, array $itemOptions): void
     {
         $options = [
-            'label' => !empty($item['hideLabel']) ? false : $item['label'],
-            'required' => $item['required'],
+            'label' => !empty($itemOptions['hideLabel']) ? false : $itemOptions['label'],
+            'required' => $itemOptions['required'],
             'compound' => false,
             'choice_label' => static function(Planet $planet) {
                 return $planet->label;
@@ -94,11 +98,11 @@ class PlanetItem extends Item
             ],
         ];
 
-        if ($item['inklusivePluto']) {
+        if ($itemOptions['inklusivePluto']) {
             $options['choices'][] = new Planet(4, 'Pluto', 2374);
         }
 
-        $builder->add($item['name'], ChoiceType::class, $options);
+        $builder->add($itemOptions['name'], ChoiceType::class, $options);
     }
 
     /**
@@ -106,7 +110,7 @@ class PlanetItem extends Item
      *
      * {@inheritdoc}
      */
-    public static function getVariables(array $itemOptions): array
+    public static function getVariables(array $item): array
     {
         return [
             $item['name'].'.label',
