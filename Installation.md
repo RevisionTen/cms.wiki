@@ -67,6 +67,8 @@ You can find the full configuration in [`/vendor/revision-ten/cms/Resources/conf
 
 ### Extend your Bootstrap spacing classes
 
+Install [webpack encore](https://symfony.com/doc/current/frontend/encore/installation.html) (use Yarn as a package manager) and install [Bootstrap 5](https://getbootstrap.com/) with Yarn.
+
 Add a 6er-spacing Bootstrap utility class to your css.
 
 _variables.scss
