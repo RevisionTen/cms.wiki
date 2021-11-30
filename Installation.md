@@ -103,7 +103,6 @@ key        shmid      owner      perms      bytes      nattch     status
 If for whatever reason the SHM can't be created, the cache will be disabled.
 
 
-[packagist]: https://packagist.org/packages/revision-ten/cms
-[composer]: http://getcomposer.org/
+
 [use-gmail]: https://symfony.com/doc/current/email.html#using-gmail-to-send-emails
 [config]: https://github.com/RevisionTen/cms/blob/master/Resources/config/cms.yaml
