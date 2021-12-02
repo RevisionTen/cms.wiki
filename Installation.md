@@ -15,7 +15,7 @@ MAILER_DSN=smtp://localhost
 ###< symfony/mailer ###
 ```
 
-Add the slugify bundle to your bundles:
+Add the slugify bundle to your bundles. This needs to happen before the CMS bundle is installed, because the bundle is not added automatically.
 ```
 // config/bundles.php
 return [
@@ -24,7 +24,7 @@ return [
 ];
 ```
 
-
+Install the CMS bundle and its dependencies with this command:
 ```bash
 composer req revision-ten/cms
 ```
