@@ -29,7 +29,7 @@ Install the CMS bundle and its dependencies with this command:
 composer req revision-ten/cms
 ```
 
-### Step 2: Add the new bundles to the kernel
+### Step 2: Fix bundle order
 
 Make sure the newly added bundles in config/bundles.php are **in this order**:
 ```PHP
