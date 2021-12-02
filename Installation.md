@@ -31,12 +31,16 @@ composer req revision-ten/cms
 
 ### Step 2: Add the new bundles to the kernel
 
-Add the following bundles to your config/bundles.php **in this order**:
+Make sure the newly added bundle in config/bundles.php are **in this order**:
 ```PHP
-RevisionTen\CQRS\CQRSBundle::class => ['all' => true],
-RevisionTen\CMS\CMSBundle::class => ['all' => true],
-RevisionTen\Forms\FormsBundle::class => ['all' => true],
-Cocur\Slugify\Bridge\Symfony\CocurSlugifyBundle::class => ['all' => true],
+return [
+    // ...
+    Cocur\Slugify\Bridge\Symfony\CocurSlugifyBundle::class => ['all' => true],
+    Gregwar\ImageBundle\GregwarImageBundle::class => ['all' => true],
+    RevisionTen\CQRS\CQRSBundle::class => ['all' => true],
+    RevisionTen\CMS\CMSBundle::class => ['all' => true],
+    RevisionTen\Forms\FormsBundle::class => ['all' => true],
+]
 ```
 
 ### Step 3: Add routes
