@@ -8,6 +8,23 @@ symfony new --full my_project
 
 ### Step 1. Install the CMS bundle via composer
 
+Make sure you mailer is configured by uncommenting `MAILER_DSN` in your .env file:
+```
+###> symfony/mailer ###
+MAILER_DSN=smtp://localhost
+###< symfony/mailer ###
+```
+
+Add the slugify bundle to your bundles:
+```
+// config/bundles.php
+return [
+    // ...
+    Cocur\Slugify\Bridge\Symfony\CocurSlugifyBundle::class => ['all' => true],
+];
+```
+
+
 ```bash
 composer req revision-ten/cms
 ```
