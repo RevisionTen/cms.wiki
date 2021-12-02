@@ -16,7 +16,7 @@ MAILER_DSN=smtp://localhost
 ```
 
 Add the slugify bundle to your bundles. This needs to happen before the CMS bundle is installed, because the bundle is not added automatically.
-```
+```PHP
 // config/bundles.php
 return [
     // ...
