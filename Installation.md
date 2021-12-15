@@ -92,8 +92,9 @@ Install [webpack encore](https://symfony.com/doc/current/frontend/encore/install
 
 Add a 6er-spacing Bootstrap utility class to your css.
 
-_variables.scss
+
 ```SCSS
+// _variables.scss
 $spacer: 1rem !default;
 $spacers: () !default;
 $spacers: map-merge(
@@ -109,6 +110,16 @@ $spacers: map-merge(
     $spacers
 );
 ```
+
+Add the following SCSS to make sure the backend element editor CSS looks right in Bootstrap 5:
+```
+// components/_editor.scss
+[data-type="Column"]::before {
+    left: $grid-gutter-width/2!important;
+    right: $grid-gutter-width/2!important;
+}
+```
+
 
 ### Caching
 
