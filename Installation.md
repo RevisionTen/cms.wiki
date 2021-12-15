@@ -112,7 +112,7 @@ $spacers: map-merge(
 ```
 
 Add the following SCSS to make sure the backend element editor CSS looks right in Bootstrap 5:
-```
+```SCSS
 // components/_editor.scss
 [data-type="Column"]::before {
     left: $grid-gutter-width/2!important;
