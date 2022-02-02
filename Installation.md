@@ -70,8 +70,6 @@ Run `bin/console assets:install --symlink` to install the bundle assets.
 
 ### Setup
 
-Make sure your website is able to send emails first. [Use gmail If you can't send emails locally][use-gmail].
-
 Install the default roles with the command `bin/console cms:install:roles`.
 
 Create an admin user with the command: `bin/console cms:user:create`.
@@ -142,6 +140,4 @@ key        shmid      owner      perms      bytes      nattch     status
 If for whatever reason the SHM can't be created, the cache will be disabled.
 
 
-
-[use-gmail]: https://symfony.com/doc/current/email.html#using-gmail-to-send-emails
 [config]: https://github.com/RevisionTen/cms/blob/master/Resources/config/cms.yaml
