@@ -3,7 +3,7 @@
 
 Create your Symfony application:
 ```
-symfony new --full my_project --version=5.4
+symfony new --webapp my_project --version=5.4
 ```
 
 ### Step 1. Install the CMS bundle via composer
