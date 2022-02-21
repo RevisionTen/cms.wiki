@@ -135,6 +135,9 @@ Add the following SCSS to make sure the backend element editor CSS looks right i
         left: $width/2!important;
         right: $width/2!important;
     }
+    .row.gx-#{$name} > * > .ui-resizable-e {
+        right: (($width/2) - .5rem)!important;
+    }
 }
 [data-uuid].alert::before,
 body.body-edit.hide-editor [data-uuid]::before {
