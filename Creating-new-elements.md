@@ -6,19 +6,19 @@ Please refer to the userguide on how to add elements to a page, and how to edit 
  
 The CMS provides a collection of default elements.
 
-### Default elements
+## Default elements
 
 The most basic elements, are the layout elements:
 
-#### Section
+### Section
 A "section" is a predefined space in the page template. By "activating" a section in the CMS, a section element is placed in the predefined space in the template.
 A section can only have "Row" element children by default. 
 
-#### Row
+### Row
 A "row" is an element that provides a bootstrap row.
 A row can only have "Column" element children by default.
 
-#### Column
+### Column
 A "column" is an element that provides a bootstrap column.
 Column elements can have all types of child elements.
 
@@ -44,27 +44,27 @@ The above elements can be used to create a layout in which the actual content is
 
 The following elements can be used to place content in a page:
 
-#### Text
+### Text
 Displays a text.
 
-#### Image
+### Image
 Displays a single image.
 
-#### Images
+### Images
 Displays a an image gallery.
 
-#### Form
+### Form
 Displays a form.
 
 As well as additional elements.
 
-### Adding custom elements
+## Adding custom elements
 
-Some content can not be displayed by using default elements. To do this, a custom element is required.
+Some content is too complex and cannot be displayed by using default elements. To get around this, a custom element is required.
 
 An element typically consists of 3 parts:
 
-1. An element configuration
+### 1. An element configuration
 The configuration defines the name and icon of the element, as well as the form type and template that should be used.
 A configuration might look like this:
 ```YAML
@@ -77,7 +77,7 @@ cms:
             icon: 'fas fa-globe'
 ```
 
-2. A symfony form type
+### 2. A symfony form type
 The form type provides the interface with which the user can add data to the element.
 It must be a symfony form type that extends the default `element` class.
 Example `src/Form/Elements/Planet.php`:
@@ -105,7 +105,7 @@ class Planet extends Element
 }
 ```
 
-3. A twig template
+### 3. A twig template
 The twig template is used to render the elements output.
 Example:
 ```TWIG
