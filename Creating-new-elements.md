@@ -79,8 +79,10 @@ cms:
 
 ### 2. A symfony form type
 The form type provides the interface with which the user can add data to the element.
-It must be a symfony form type that extends the default `element` class.
+It must be a symfony form type that extends the default `RevisionTen\CMS\Form\Elements\Element` class.
+
 Example `src/Form/Elements/Planet.php`:
+
 ```PHP
 <?php
 
@@ -107,7 +109,9 @@ class Planet extends Element
 
 ### 3. A twig template
 The twig template is used to render the elements output.
+
 Example:
+
 ```TWIG
 <div {{ editorAttr(element, edit) }} class="{{ elementClasses(element) }}">
 Hello, I'm the planet {{ element.data.planetName }}
