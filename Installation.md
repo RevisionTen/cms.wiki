@@ -111,7 +111,11 @@ $spacers: map-merge(
 
 Add the following SCSS to make sure the backend element editor CSS looks right in Bootstrap 5:
 ```SCSS
-// components/_editor.scss
+// components/_editor.scss or standalone editor.scss
+@import "variables";
+@import "~bootstrap/scss/functions";
+@import "~bootstrap/scss/variables";
+
 .editor-grid.row {
     margin-left: -($grid-gutter-width/2)!important;
     margin-right: -($grid-gutter-width/2)!important;
@@ -119,9 +123,28 @@ Add the following SCSS to make sure the backend element editor CSS looks right i
     max-width: unset;
 }
 .editor-grid .col::after,
+[data-type="Row"]::before,
 [data-type="Column"]::before {
     left: $grid-gutter-width/2!important;
     right: $grid-gutter-width/2!important;
+}
+@each $name, $width in $spacers {
+    .row.gx-#{$name} > .editor-grid .col::after,
+    [data-type="Row"].gx-#{$name}::before,
+    .row.gx-#{$name} [data-type="Column"]::before {
+        left: $width/2!important;
+        right: $width/2!important;
+    }
+}
+[data-uuid].alert::before,
+body.body-edit.hide-editor [data-uuid]::before {
+    background: none!important;
+}
+body .alert .editor .text-dark {
+    color: $white!important;
+}
+[data-uuid] > * {
+    clear: both;
 }
 ```
 
