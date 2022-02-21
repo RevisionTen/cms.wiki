@@ -67,6 +67,9 @@ An element typically consists of 3 parts:
 ### 1. An element configuration
 The configuration defines the name and icon of the element, as well as the form type and template that should be used.
 A configuration might look like this:
+
+Example `./config/packages/cms.yaml`:
+
 ```YAML
 cms:
     page_elements:
@@ -81,15 +84,16 @@ cms:
 The form type provides the interface with which the user can add data to the element.
 It must be a symfony form type that extends the default `RevisionTen\CMS\Form\Elements\Element` class.
 
-Example `src/Form/Elements/Planet.php`:
+Example `./src/Form/Elements/Planet.php`:
 
 ```PHP
 <?php
 
 declare(strict_types=1);
 
-namespace RevisionTen\CMS\Form\Elements;
+namespace App\Form\Elements;
 
+use RevisionTen\CMS\Form\Elements\Element;
 use Symfony\Component\Form\Extension\Core\Type\TextType;
 use Symfony\Component\Form\FormBuilderInterface;
 
@@ -110,7 +114,7 @@ class Planet extends Element
 ### 3. A twig template
 The twig template is used to render the elements output.
 
-Example:
+Example `./templates/Elements/planet.html.twig`:
 
 ```TWIG
 <div {{ editorAttr(element, edit) }} class="{{ elementClasses(element) }}">
